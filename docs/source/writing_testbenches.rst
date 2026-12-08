@@ -95,8 +95,10 @@ The Python type of a value depends on the handle's HDL type:
   are of type :class:`~cocotb.types.LogicArray`.
 * Integer nets and constants (``integer``, ``natural``, etc.) return :class:`int`.
 * Floating point nets and constants (``real``) return :class:`float`.
-* Boolean nets and constants (``boolean``) return :class:`bool`.
+* Boolean nets and constants (``boolean``) return :class:`int` (``0`` or ``1``).
 * String nets and constants (``string``) return :class:`bytes`.
+
+See :ref:`hdl-data-types` for more HDL types and how to access records, arrays, and structs.
 
 .. todo::
     Add simple example of how to use LogicArray

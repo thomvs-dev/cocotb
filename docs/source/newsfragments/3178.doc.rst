@@ -1,0 +1,1 @@
+Added :ref:`hdl-data-types`, which shows the simulator object and value type cocotb uses for common VHDL and Verilog data types, and how to access records, arrays, and structs.
